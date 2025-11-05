@@ -1,0 +1,46 @@
+{
+  "fileName": "HelloWorld.cbl",
+  "filePath": "C:\\Users\\Lakshmi Prasanna\\Projects\\Parsing\\cobol-parser-python\\.\\test_cobol_input\\HelloWorld.cbl",
+  "fileSize": 151,
+  "parseStatus": "SUCCESS",
+  "compilationUnits": [
+    {
+      "name": "HelloWorld",
+      "programId": "HelloWorld",
+      "identificationDivision": {
+        "present": true,
+        "programId": "HelloWorld"
+      },
+      "environmentDivision": {
+        "present": false
+      },
+      "dataDivision": {
+        "present": true,
+        "workingStorageSection": {
+          "present": true,
+          "dataEntries": [
+            {
+              "levelNumber": "1",
+              "name": "ITEMS",
+              "hasValue": false
+            },
+            {
+              "levelNumber": "2",
+              "name": "ITEM1",
+              "hasValue": false
+            },
+            {
+              "levelNumber": "2",
+              "name": "ITEM2",
+              "hasValue": false
+            }
+          ],
+          "totalEntries": 3
+        }
+      },
+      "procedureDivision": {
+        "present": false
+      }
+    }
+  ]
+}

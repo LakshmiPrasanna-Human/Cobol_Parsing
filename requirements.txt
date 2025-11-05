@@ -1,0 +1,10 @@
+# No external dependencies required!
+# The parser only uses Python standard library:
+# - subprocess
+# - json
+# - pathlib
+# - typing
+# - collections
+
+# Optional: For better CLI experience
+# colorama==0.4.6  # Colored terminal output (optional)

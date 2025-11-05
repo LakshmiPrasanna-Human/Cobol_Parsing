@@ -1,0 +1,32 @@
+{
+  "fileName": "hello.cbl",
+  "filePath": "C:\\Users\\Lakshmi Prasanna\\Projects\\Parsing\\cobol-parser-python\\.\\test_cobol_input\\hello.cbl",
+  "fileSize": 189,
+  "parseStatus": "SUCCESS",
+  "compilationUnits": [
+    {
+      "name": "Hello",
+      "programId": "Hello",
+      "identificationDivision": {
+        "present": true,
+        "programId": "Hello"
+      },
+      "environmentDivision": {
+        "present": false
+      },
+      "dataDivision": {
+        "present": false
+      },
+      "procedureDivision": {
+        "present": true,
+        "paragraphCount": 0,
+        "sectionCount": 0,
+        "totalStatements": 3,
+        "statementsByType": {
+          "DISPLAY": 2,
+          "STOP": 1
+        }
+      }
+    }
+  ]
+}

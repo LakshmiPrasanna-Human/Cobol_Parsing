@@ -1,0 +1,3 @@
+com\cobolparser\CobolASTUtils.class
+com\cobolparser\CobolBatchParserCLI.class
+com\cobolparser\CobolParserCLI.class

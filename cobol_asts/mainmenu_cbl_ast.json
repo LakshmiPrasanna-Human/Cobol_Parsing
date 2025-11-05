@@ -1,0 +1,40 @@
+{
+  "fileName": "mainmenu.cbl",
+  "filePath": "C:\\Users\\Lakshmi Prasanna\\Projects\\Parsing\\cobol-parser-python\\.\\test_cobol_input\\mainmenu.cbl",
+  "fileSize": 1751,
+  "parseStatus": "SUCCESS",
+  "compilationUnits": [
+    {
+      "name": "Mainmenu",
+      "programId": "Mainmenu",
+      "identificationDivision": {
+        "present": true,
+        "programId": "Mainmenu"
+      },
+      "environmentDivision": {
+        "present": true
+      },
+      "dataDivision": {
+        "present": true,
+        "workingStorageSection": {
+          "present": true,
+          "dataEntries": [
+            {
+              "levelNumber": "1",
+              "name": "USER-CHOICE",
+              "hasValue": false
+            }
+          ],
+          "totalEntries": 1
+        }
+      },
+      "procedureDivision": {
+        "present": true,
+        "paragraphCount": 1,
+        "sectionCount": 0,
+        "totalStatements": 0,
+        "statementsByType": {}
+      }
+    }
+  ]
+}

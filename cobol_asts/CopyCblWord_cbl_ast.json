@@ -1,0 +1,32 @@
+{
+  "fileName": "CopyCblWord.cbl",
+  "filePath": "C:\\Users\\Lakshmi Prasanna\\Projects\\Parsing\\cobol-parser-python\\.\\test_cobol_input\\CopyCblWord.cbl",
+  "fileSize": 137,
+  "parseStatus": "SUCCESS",
+  "compilationUnits": [
+    {
+      "name": "CopyCblWord",
+      "programId": "CopyCblWord",
+      "identificationDivision": {
+        "present": true,
+        "programId": "CopyCblWord"
+      },
+      "environmentDivision": {
+        "present": false
+      },
+      "dataDivision": {
+        "present": false
+      },
+      "procedureDivision": {
+        "present": true,
+        "paragraphCount": 0,
+        "sectionCount": 0,
+        "totalStatements": 2,
+        "statementsByType": {
+          "DISPLAY": 1,
+          "STOP": 1
+        }
+      }
+    }
+  ]
+}

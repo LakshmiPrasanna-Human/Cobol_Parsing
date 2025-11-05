@@ -1,0 +1,31 @@
+{
+  "fileName": "ASGElement.cbl",
+  "filePath": "C:\\Users\\Lakshmi Prasanna\\Projects\\Parsing\\cobol-parser-python\\.\\test_cobol_input\\ASGElement.cbl",
+  "fileSize": 90,
+  "parseStatus": "SUCCESS",
+  "compilationUnits": [
+    {
+      "name": "ASGElement",
+      "programId": "ASGElement",
+      "identificationDivision": {
+        "present": true,
+        "programId": "ASGElement"
+      },
+      "environmentDivision": {
+        "present": false
+      },
+      "dataDivision": {
+        "present": false
+      },
+      "procedureDivision": {
+        "present": true,
+        "paragraphCount": 0,
+        "sectionCount": 0,
+        "totalStatements": 1,
+        "statementsByType": {
+          "DISPLAY": 1
+        }
+      }
+    }
+  ]
+}
